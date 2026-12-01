@@ -1,8 +1,22 @@
-# Pulau Bertahan
+# kochak05-survival-game
 
-Game survival 2D orisinal: kamu terdampar di sebuah pulau dan harus bertahan
-hidup. Kumpulkan kayu, buah dan batu di siang hari, bangun gubuk dan api
-unggun, buat obor, lalu hadapi serigala yang keluar di malam hari.
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/kochak05/kochak05-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/kochak05/kochak05-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
+Pulau Bertahan — game survival 2D orisinal: kamu terdampar di sebuah pulau
+dan harus bertahan hidup. Kumpulkan kayu, buah dan batu di siang hari, bangun
+gubuk dan api unggun, buat obor, lalu hadapi serigala yang keluar di malam hari.
+
+## Run it
+
+```sh
+python3 -m http.server 8000 --directory game
+```
+
+Lalu buka http://localhost:8000 di browser. Atau langsung buka
+`game/index.html` — game ini tidak butuh server dan tidak membuat permintaan
+jaringan sama sekali.
 
 ## Cara bermain
 
@@ -30,3 +44,7 @@ Semua aset digambar dengan kode. `main.ts` menyalin `game/` dan
 ## Lisensi
 
 MIT — lihat `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=249w03hp&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
