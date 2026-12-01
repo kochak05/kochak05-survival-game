@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulau Bertahan — Survival Game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #101a14; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, serif; }
+  #wrap { position: relative; }
+  canvas { display: block; background: #2e6f8e; border: 4px solid #5a4632; border-radius: 6px; max-width: 96vw; max-height: 92vh; }
+  #hint { color: #cfe3c0; text-align: center; font-size: 13px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hint">WASD / panah: bergerak &nbsp;·&nbsp; E: kumpul &nbsp;·&nbsp; 1: gubuk &nbsp;·&nbsp; 2: api unggun &nbsp;·&nbsp; 3: obor &nbsp;·&nbsp; Spasi: serang &nbsp;·&nbsp; F: makan buah &nbsp;·&nbsp; G: makan daging</div>
+</div>
+<script src="world.js"></script>
+<script src="player.js"></script>
+<script src="gather.js"></script>
+<script src="build.js"></script>
+<script src="threat.js"></script>
+<script src="hud.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
